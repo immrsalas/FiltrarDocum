@@ -1,0 +1,14 @@
+C:\Users\marti\source\repos\FiltrarDocum\bin\Debug\net8.0\FiltrarDocum.exe
+C:\Users\marti\source\repos\FiltrarDocum\bin\Debug\net8.0\FiltrarDocum.deps.json
+C:\Users\marti\source\repos\FiltrarDocum\bin\Debug\net8.0\FiltrarDocum.runtimeconfig.json
+C:\Users\marti\source\repos\FiltrarDocum\bin\Debug\net8.0\FiltrarDocum.dll
+C:\Users\marti\source\repos\FiltrarDocum\bin\Debug\net8.0\FiltrarDocum.pdb
+C:\Users\marti\source\repos\FiltrarDocum\obj\Debug\net8.0\FiltrarDocum.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\marti\source\repos\FiltrarDocum\obj\Debug\net8.0\FiltrarDocum.AssemblyInfoInputs.cache
+C:\Users\marti\source\repos\FiltrarDocum\obj\Debug\net8.0\FiltrarDocum.AssemblyInfo.cs
+C:\Users\marti\source\repos\FiltrarDocum\obj\Debug\net8.0\FiltrarDocum.csproj.CoreCompileInputs.cache
+C:\Users\marti\source\repos\FiltrarDocum\obj\Debug\net8.0\FiltrarDocum.dll
+C:\Users\marti\source\repos\FiltrarDocum\obj\Debug\net8.0\refint\FiltrarDocum.dll
+C:\Users\marti\source\repos\FiltrarDocum\obj\Debug\net8.0\FiltrarDocum.pdb
+C:\Users\marti\source\repos\FiltrarDocum\obj\Debug\net8.0\FiltrarDocum.genruntimeconfig.cache
+C:\Users\marti\source\repos\FiltrarDocum\obj\Debug\net8.0\ref\FiltrarDocum.dll
